@@ -1,0 +1,1 @@
+export 'boarding_controller.dart';
